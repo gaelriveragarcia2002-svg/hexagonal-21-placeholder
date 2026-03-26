@@ -24,9 +24,11 @@ export class HttpAuthRepository implements AuthRepository {
       username: v.email,
       password: v.password,
     };
-    return this._http
-      .post<any>(HttpAuthRepository.API_URL, payload)
-      .pipe(map((response) => AuthMapper.toDomain(response)));
+
+    return this._http.post<any>(HttpAuthRepository.API_URL, payload)
+      .pipe(
+        map((response) => AuthMapper.toDomain(response))
+      );
   }
 
   register(): Observable<AuthUser> {
