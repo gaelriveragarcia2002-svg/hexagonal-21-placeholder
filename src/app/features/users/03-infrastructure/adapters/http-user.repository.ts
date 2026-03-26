@@ -1,6 +1,6 @@
 import { HttpClient } from '@angular/common/http';
 import { Injectable, inject } from '@angular/core';
-import { ApiResponse } from '@core/common/models/api-response.model';
+import { ApiResponse } from '@core/common/infrastructure/dtos/api-response.model';
 import { User } from '@features/users/01-domain/models/user.model';
 import { UserRepository } from '@features/users/01-domain/ports/user.repository';
 import { map, Observable } from 'rxjs';
